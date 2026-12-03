@@ -120,7 +120,7 @@ const Footer = () => {
 
               {/* LinkedIn */}
               <a
-                href="https://www.linkedin.com/in/ganesh-c-5124063bb/"
+                href="https://www.linkedin.com/in/ganesh-c-2402ba447/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center group"
