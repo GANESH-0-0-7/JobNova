@@ -180,8 +180,8 @@ const Footer = () => {
           <p className="text-gray-400 text-sm text-center">
             Built with{" "}
             <span className="text-white font-semibold">React</span> •{" "}
-            <span className="text-white font-semibold">Node.js</span> •{" "}
-            <span className="text-white font-semibold">Express</span> •{" "}
+            <span className="text-white font-semibold">Java Spring Boot</span> •{" "}
+            <span className="text-white font-semibold">JS</span> •{" "}
             <span className="text-white font-semibold">MongoDB</span>
           </p>
 
